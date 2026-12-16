@@ -4,6 +4,8 @@
 
 **A gamified coding-practice platform: solve challenges in a browser editor, earn XP, build streaks and climb a leaderboard.**
 
+### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/code-spark/index.html)
+
 Python · Django · Django REST Framework · Celery · Redis · Judge0 · Bootstrap
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -84,7 +86,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - Combined session and JWT authentication, with allauth for social sign-in.
 - Docker, nginx and gunicorn configuration files and a health endpoint.
 
-## Status & Scope
+## Scope
 
 - The screenshots come from a local demo build seeded with fictional users, challenges and submissions; a one-click demo login is enabled only by an environment flag.
 - Running the demo required small fixes to mismatches between views, serializers and models, plus a few missing front-end assets.
