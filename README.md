@@ -4,7 +4,7 @@
 
 **A gamified coding-practice platform: solve challenges in a browser editor, earn XP, build streaks and climb a leaderboard.**
 
-### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/code-spark/index.html)
+### [Live link: try it in the browser](https://fw-global-orpin.vercel.app/demos/code-spark/index.html)
 
 Python · Django · Django REST Framework · Celery · Redis · Judge0 · Bootstrap
 
@@ -26,7 +26,7 @@ Python · Django · Django REST Framework · Celery · Redis · Judge0 · Bootst
     <td><img src="assets/screenshots/code-spark-code-editor.webp" width="440" alt="Code editor with language and theme selectors, templates and keyboard shortcuts" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 </div>
 
@@ -88,9 +88,9 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Scope
 
-- The screenshots come from a local demo build seeded with fictional users, challenges and submissions; a one-click demo login is enabled only by an environment flag.
-- Running the demo required small fixes to mismatches between views, serializers and models, plus a few missing front-end assets.
-- **Run Code was not exercised in the demo:** it needs a Judge0 service, which was not available, so no execution results are shown.
+- The screenshots come from a local build seeded with fictional users, challenges and submissions; a one-click sample-user login is enabled only by an environment flag.
+- Running the app locally required small fixes to mismatches between views, serializers and models, plus a few missing front-end assets.
+- **Run Code was not exercised in this build:** it needs a Judge0 service, which was not available, so no execution results are shown.
 - The WebSocket layer (Channels) is scaffolded but not active. There is no AI or LLM feature.
 - No load testing has been performed.
 

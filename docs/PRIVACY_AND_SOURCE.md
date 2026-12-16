@@ -4,11 +4,11 @@
 
 Production source code is private and not included in this repository. This portfolio contains analysis, diagrams, and documentation only.
 
-## Demo data
+## Sample data
 
-All data shown (user profiles, leaderboard, submissions, badges) uses fictional demo data. No real user information is included.
+All data shown (user profiles, leaderboard, submissions, badges) uses fictional sample data. No real user information is included.
 
-When run locally with `CODESPARK_DEMO=1`, a seed script populates the database with five @example.com users, twelve sample challenges, and seeded progress history. This allows demonstration without exposing actual users.
+When run locally in sample-data mode, a seed script populates the database with five @example.com users, twelve sample challenges, and seeded progress history. This lets the product be shown without exposing actual users.
 
 ## Secrets and configuration
 

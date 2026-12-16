@@ -18,6 +18,6 @@ Code-Spark is a Django-powered coding-practice platform. Users solve challenges,
 
 Email sign-up or social sign-in (Google, GitHub) via django-allauth. JWT tokens stored in browser localStorage. Flow: Sign up → Dashboard → Browse challenges → Open editor → Write code → Submit → See results and XP → Track progress.
 
-## Demo mode
+## Sample-data mode
 
-Environment variable `CODESPARK_DEMO=1` enables one-click demo login with fictional user (email @example.com). Real sign-up and sign-in unchanged. Demo data: seeded users, 12 sample challenges, badges, submission history.
+An environment variable enables one-click sample-user login with a fictional user (email @example.com). Real sign-up and sign-in unchanged. Sample data: seeded users, 12 sample challenges, badges, submission history.
